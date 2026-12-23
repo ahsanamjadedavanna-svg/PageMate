@@ -13,3 +13,6 @@ it can read epub/.txt + some pdfs. it has calender, & to do list  andnotepad
 - Wi-Fi and Bluetooth connectivity.
 - File transfer capabilities.
 
+## credits &references 
+- snapfit case on printable [https://www.printables.com/model/1479138-snap-fit-case-for-crowpanel-5-inch] by @Mechaela_574271
+- official panel details [https://github.com/Elecrow-RD/CrowPanel-Advance-5-HMI-ESP32-S3-AI-Powered-IPS-Touch-Screen-800x480/tree/master/3D%20file] by elecrow
